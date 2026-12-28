@@ -79,7 +79,7 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--template", default=str(DEFAULT_TEMPLATE))
     ap.add_argument("--out", default=str(DEFAULT_OUT))
-    ap.add_argument("--github-url", default="待确认公开仓库后补填（见 README）")
+    ap.add_argument("--github-url", default="https://github.com/TinjiYDon/lab5-multimodal-sentiment")
     args = ap.parse_args()
 
     doc = Document(args.template)

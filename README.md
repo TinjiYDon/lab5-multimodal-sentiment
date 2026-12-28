@@ -1,5 +1,7 @@
 # 实验五：多模态情感分析（自适应门控融合 + 类别加权）
 
+**代码仓库（GitHub，公开）：** https://github.com/TinjiYDon/lab5-multimodal-sentiment
+
 《当代人工智能》实验五代码与实验记录。任务：给定社交媒体图文对（一条文本 + 一张图片），预测 `positive / neutral / negative` 三分类情感标签。
 
 本仓库包含可复现的完整流程：数据审计 → 冻结编码器特征提取 → 融合头训练/调参 → 5 种模型 × 2 种损失 × 3 个种子的验证实验 → 分析作图 → 全量重训并生成测试集预测。
@@ -302,7 +304,7 @@ python scripts/verify_submission.py
 - [x] 测试集预测文件 `outputs/test_predictions.txt`（511 行 + 表头；guid 顺序不变；标签仅三类；无 `null`）
 - [x] 验证集结果、类别加权消融、门控诊断、坏例
 - [x] 不提交原始数据文件（`.gitignore` 已忽略；提交 zip 需再次确认不含 `data/`、`train.txt`、`test_without_label.txt`）
-- [ ] 上传 GitHub 并在报告第一页填地址（等用户确认仓库可见性/推送后完成）
+- [x] 已上传公开 GitHub 仓库并在报告第一页填入地址：https://github.com/TinjiYDon/lab5-multimodal-sentiment
 - [x] 最终 PDF 报告（由固定模板生成，7 页；见 `report/实验五报告.pdf`）
 
 ### 数据/结果完整性自检
