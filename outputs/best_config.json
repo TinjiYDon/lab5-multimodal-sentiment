@@ -1,0 +1,16 @@
+{
+  "selected": {
+    "d": 256,
+    "hidden": 128,
+    "dropout": 0.2,
+    "lr": 0.0003,
+    "weight_decay": 0.1,
+    "epochs": 60
+  },
+  "selection_metric": "validation macro_f1 (seed 42)",
+  "val_macro_f1": 0.6498651292686907,
+  "val_accuracy": 0.7340823970037453,
+  "best_epoch_seed42": 40,
+  "n_candidates": 16,
+  "total_seconds": 99.2
+}

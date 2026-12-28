@@ -1,0 +1,23 @@
+# Raw course data (do not redistribute / do not commit)
+/data/
+/train.txt
+/test_without_label.txt
+
+# Local caches and environments
+/cache/
+/.venv/
+/__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Large checkpoints (regenerate with python scripts/download_models.py)
+/checkpoints/
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Scratch / temporary
+/_scratch/
+*.log

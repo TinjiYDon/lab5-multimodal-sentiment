@@ -1,0 +1,51 @@
+{
+  "model": "gated",
+  "loss": "wce",
+  "refit_on": "all 4000 labelled samples (train + validation)",
+  "refit_epochs": 5,
+  "refit_epoch_rule": "epoch maximizing mean validation macro-F1 over seeds 42/1337/2024 (common epoch)",
+  "scheduler_T_max": 60,
+  "seeds": [
+    42,
+    1337,
+    2024
+  ],
+  "config": {
+    "d": 256,
+    "hidden": 128,
+    "dropout": 0.2,
+    "lr": 0.0003,
+    "weight_decay": 0.1,
+    "epochs": 60,
+    "batch_size": 128,
+    "grad_clip": 1.0,
+    "scheduler": "cosine",
+    "eta_min_ratio": 0.05,
+    "n_params": 789509
+  },
+  "n_test": 511,
+  "pred_counts": {
+    "positive": 253,
+    "neutral": 96,
+    "negative": 162
+  },
+  "mean_max_probability": 0.7997778168571439,
+  "per_seed_pred_counts": {
+    "42": {
+      "positive": 234,
+      "neutral": 95,
+      "negative": 182
+    },
+    "1337": {
+      "positive": 257,
+      "neutral": 106,
+      "negative": 148
+    },
+    "2024": {
+      "positive": 257,
+      "neutral": 94,
+      "negative": 160
+    }
+  },
+  "test_prediction_file": "outputs/test_predictions.txt"
+}

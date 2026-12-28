@@ -1,0 +1,67 @@
+{
+  "n_train": 4000,
+  "n_test": 511,
+  "n_pairs_total": 4869,
+  "n_unreferenced_pairs": 358,
+  "label_counts": {
+    "negative": 1193,
+    "neutral": 419,
+    "positive": 2388
+  },
+  "text_encodings_all_pairs": {
+    "utf-8": 3738,
+    "gb18030": 1128,
+    "latin-1": 1,
+    "cp1252": 2
+  },
+  "text_encodings_train": {
+    "gb18030": 940,
+    "utf-8": 3057,
+    "cp1252": 2,
+    "latin-1": 1
+  },
+  "text_train": {
+    "char_len_min": 3,
+    "char_len_p25": 66.0,
+    "char_len_median": 91.0,
+    "char_len_mean": 90.83875,
+    "char_len_p75": 116.0,
+    "char_len_max": 140,
+    "with_hashtag": 2029,
+    "with_mention": 2178,
+    "with_url": 957,
+    "with_rt": 1635,
+    "with_non_ascii": 945,
+    "with_ellipsis_truncation": 716,
+    "n_unique_texts": 3853,
+    "n": 4000
+  },
+  "text_test": {
+    "char_len_min": 3,
+    "char_len_p25": 62.0,
+    "char_len_median": 91.0,
+    "char_len_mean": 88.18786692759295,
+    "char_len_p75": 116.0,
+    "char_len_max": 140,
+    "with_hashtag": 250,
+    "with_mention": 263,
+    "with_url": 110,
+    "with_rt": 187,
+    "with_non_ascii": 118,
+    "with_ellipsis_truncation": 93,
+    "n_unique_texts": 508,
+    "n": 511
+  },
+  "duplicate_text_groups": 122,
+  "rows_in_duplicate_text_groups": 269,
+  "conflicting_duplicate_texts": 34,
+  "images_checked": 4511,
+  "bad_images": [],
+  "image_width_median": 600.0,
+  "image_height_median": 452.0,
+  "image_min_side_p5": 222.0,
+  "image_min_side_median": 450.0,
+  "image_min_side_max": 600,
+  "image_mode_check": "RGB conversion + verify passed for all referenced images",
+  "missing_pairs": []
+}
